@@ -12,7 +12,7 @@ import lombok.NoArgsConstructor;
 public class Emprunt {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
     private String dateEmprunt;
     private String dateRetourPrevue;
     private String dateRetourEffective;

@@ -14,7 +14,7 @@ import java.util.List;
 public class Auteur {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
     private String nom;
     private String prenom;
     private String nationalite;

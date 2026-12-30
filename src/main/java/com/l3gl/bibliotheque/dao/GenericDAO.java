@@ -1,4 +1,4 @@
-package com.l3gl.bibliotheque.service;
+package com.l3gl.bibliotheque.dao;
 
 import java.util.List;
 
